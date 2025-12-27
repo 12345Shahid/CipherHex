@@ -1,0 +1,9 @@
+# Binaries
+cipherhex
+*.o
+*.out
+
+# Test files
+encrypted.bin
+decrypted.txt
+original.txt
