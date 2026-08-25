@@ -9,11 +9,11 @@ To provide a fast, portable encryption tool capable of streaming large files thr
 
 ```mermaid
 flowchart LR
-    Input[Input File] --> Buffer[Buffered I/O (fread)]
-    Buffer --> XOR{XOR Operation}
-    Key[Multi-byte Secret Key] --> XOR
-    XOR --> OutBuffer[Buffered I/O (fwrite)]
-    OutBuffer --> Output[Output File]
+    Input["Input File"] --> Buffer["Buffered I/O (fread)"]
+    Buffer --> XOR{"XOR Operation"}
+    Key["Multi-byte Secret Key"] --> XOR
+    XOR --> OutBuffer["Buffered I/O (fwrite)"]
+    OutBuffer --> Output["Output File"]
     
     style XOR fill:#f9f,stroke:#333,stroke-width:2px
 ```
